@@ -25,6 +25,22 @@
 <link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
 
 
+<!-- Bangla font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&display=swap">
+<style>
+  :lang(bn) { font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans Bengali", sans-serif; line-height: 1.9; }
+  :lang(bn) p { margin-bottom: 1.4em; }
+
+  /* Photo strip: a row of equal thumbnails at the end of a post (2x2 on phones) */
+  .photo-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 2.5em 0 1em; }
+  .photo-strip a { display: block; border-bottom: none; }
+  .photo-strip img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 4px; transition: opacity .2s; }
+  .photo-strip a:hover img { opacity: .85; }
+  @media (max-width: 600px) { .photo-strip { grid-template-columns: repeat(2, 1fr); } }
+</style>
+
 <!-- Support for MatJax -->
 <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
